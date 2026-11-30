@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T04:45:12.180761-05:00",
+  "checked_at": "2026-11-30T17:58:18.919918-05:00",
   "zip": "27889",
   "product": "iPhone Duo",
   "stores": [
@@ -280,10 +280,10 @@
     },
     {
       "id": "t-mobile-fayetteville-nc-28314-9356",
-      "state": "unavailable",
-      "details": "T-Mobile says Out of stock. This item is not currently available.",
+      "state": "available",
+      "details": "T-Mobile says In stock; last updated Nov 30 (0 days ago).",
       "city": "Fayetteville",
-      "name": "T-Mobile Skibo Rd &amp; Chason Ridge Dr",
+      "name": "Skibo Rd & Chason Ridge Dr",
       "address": "2050 Skibo Rd, Fayetteville, NC, 28314",
       "url": "https://www.t-mobile.com/stores/pd/t-mobile-fayetteville-nc-28314-9356/apple-iphone-duo",
       "region": "Eastern NC",
