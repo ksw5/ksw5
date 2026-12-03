@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T04:30:47.946701-05:00",
+  "checked_at": "2026-12-03T07:02:10.224905-05:00",
   "zip": "27889",
   "product": "iPhone Duo",
   "stores": [
@@ -126,10 +126,10 @@
     },
     {
       "id": "t-mobile-greenville-nc-27858-9422",
-      "state": "available",
-      "details": "T-Mobile says In stock; last updated Dec 2 (0 days ago).",
+      "state": "unavailable",
+      "details": "T-Mobile says Out of stock. This item is not currently available.",
       "city": "Greenville",
-      "name": "Arlington Plaza",
+      "name": "T-Mobile Arlington Plaza",
       "address": "600-C SE Greenville Blvd, Greenville, NC, 27858",
       "url": "https://www.t-mobile.com/stores/pd/t-mobile-greenville-nc-27858-9422/apple-iphone-duo",
       "region": "Eastern NC",
@@ -281,7 +281,7 @@
     {
       "id": "t-mobile-fayetteville-nc-28314-9356",
       "state": "available",
-      "details": "T-Mobile says In stock; last updated Dec 2 (0 days ago).",
+      "details": "T-Mobile says In stock; last updated Dec 3 (0 days ago).",
       "city": "Fayetteville",
       "name": "Skibo Rd & Chason Ridge Dr",
       "address": "2050 Skibo Rd, Fayetteville, NC, 28314",
